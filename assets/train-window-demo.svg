@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+  <title id="title">高铁窗外山景示意图</title>
+  <desc id="desc">列车穿出隧道后，窗外出现云雾缭绕的青山、峡谷和铁路桥。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe9ff"/>
+      <stop offset="0.55" stop-color="#e8f7ff"/>
+      <stop offset="1" stop-color="#fff3cf"/>
+    </linearGradient>
+    <linearGradient id="mountainFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fa8a0"/>
+      <stop offset="1" stop-color="#2f6f68"/>
+    </linearGradient>
+    <linearGradient id="mountainNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f7d5b"/>
+      <stop offset="1" stop-color="#123f35"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.18"/>
+    </linearGradient>
+    <clipPath id="windowClip">
+      <rect x="58" y="52" width="604" height="796" rx="72"/>
+    </clipPath>
+  </defs>
+  <rect width="720" height="900" fill="#101827"/>
+  <g clip-path="url(#windowClip)">
+    <rect x="58" y="52" width="604" height="796" fill="url(#sky)"/>
+    <circle cx="548" cy="170" r="62" fill="#fff0a8" opacity="0.95"/>
+    <path d="M58 470 L190 300 L300 430 L430 260 L560 430 L662 330 L662 848 L58 848 Z" fill="url(#mountainFar)" opacity="0.82"/>
+    <path d="M58 610 L180 450 L310 610 L455 430 L590 620 L662 540 L662 848 L58 848 Z" fill="url(#mountainNear)"/>
+    <path d="M58 760 C190 690 300 800 430 725 C520 675 600 720 662 690 L662 848 L58 848 Z" fill="#0d2f2a"/>
+    <g opacity="0.72" fill="#ffffff">
+      <ellipse cx="210" cy="455" rx="170" ry="34"/>
+      <ellipse cx="500" cy="520" rx="190" ry="38"/>
+      <ellipse cx="300" cy="650" rx="220" ry="42"/>
+    </g>
+    <g stroke="#e8f2ff" stroke-width="7" stroke-linecap="round" opacity="0.92">
+      <path d="M92 700 C230 650 470 650 640 585" fill="none"/>
+      <path d="M170 682 L170 748 M285 662 L285 742 M405 650 L405 738 M525 625 L525 720"/>
+    </g>
+    <path d="M58 52 L250 52 L120 848 L58 848 Z" fill="#05080f" opacity="0.58"/>
+    <rect x="58" y="52" width="604" height="796" rx="72" fill="url(#glass)"/>
+  </g>
+  <rect x="58" y="52" width="604" height="796" rx="72" fill="none" stroke="#2b3852" stroke-width="22"/>
+  <rect x="92" y="760" width="536" height="54" rx="27" fill="#05080f" opacity="0.58"/>
+  <text x="360" y="796" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#ffffff">一句话，生成一条短视频</text>
+</svg>

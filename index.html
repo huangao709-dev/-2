@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="一句话成片：免费 AI 短视频提示词生成器，生成标题、分镜、英文提示词、负面提示词和发布文案。">
+  <title>一句话成片｜AI 短视频提示词生成器</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="一句话成片首页">
+      <span class="brand-mark">▶</span>
+      <span>一句话成片</span>
+    </a>
+    <nav aria-label="主导航">
+      <a href="#generator">免费生成</a>
+      <a href="#demo">案例</a>
+      <a href="#pricing">付费服务</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">免费工具 · 无需注册 · 手机可用</p>
+        <h1>输入一句话，生成能直接用的 AI 短视频提示词</h1>
+        <p class="lead">不会写提示词，也能做产品、探店、旅行、口播和带货视频。一次生成标题、分镜、英文提示词、负面提示词和发布文案。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#generator">马上免费生成</a>
+          <a class="button ghost" href="#demo">看真实案例</a>
+        </div>
+        <ul class="trust-list" aria-label="工具特点">
+          <li>适配即梦、可灵、Runway 等视频工具</li>
+          <li>支持 9:16、16:9、1:1</li>
+          <li>结果可一键复制或下载</li>
+        </ul>
+      </div>
+      <figure class="hero-demo" id="demo">
+        <img src="assets/train-window-demo.svg" alt="高铁窗外山景案例示意图">
+        <figcaption>
+          <strong>案例：高铁穿出隧道</strong>
+          <span>第一人称手机拍摄 · 隧道到山景的自然曝光变化 · 9:16</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="generator">
+      <div class="section-heading">
+        <p class="eyebrow">Prompt Generator</p>
+        <h2>生成你的短视频方案</h2>
+        <p>把想法写具体一点，结果会更好。例如不要只写“卖咖啡”，可以写“雨天窗边，一杯热拿铁冒着蒸汽，适合上班族早晨提神”。</p>
+      </div>
+
+      <div class="tool-grid">
+        <form class="panel form-panel" id="promptForm">
+          <label>
+            视频类型
+            <select id="category" name="category">
+              <option value="travel">旅行风景</option>
+              <option value="product">产品带货</option>
+              <option value="food">探店美食</option>
+              <option value="talking">口播知识</option>
+              <option value="pet">宠物萌宠</option>
+              <option value="brand">品牌广告</option>
+            </select>
+          </label>
+
+          <label class="wide">
+            你的想法
+            <textarea id="idea" name="idea" rows="4" maxlength="240" required>第一人称坐在中国高铁窗边，列车穿过黑暗隧道，突然冲进阳光，窗外是云雾缭绕的群山、峡谷和铁路桥</textarea>
+          </label>
+
+          <label>
+            目标观众
+            <input id="audience" name="audience" type="text" value="喜欢旅行和治愈风景的人" maxlength="60">
+          </label>
+
+          <label>
+            画面风格
+            <select id="style" name="style">
+              <option value="realistic">真实手机拍摄</option>
+              <option value="cinematic">电影感</option>
+              <option value="commercial">高级商业广告</option>
+              <option value="cute">可爱治愈</option>
+              <option value="documentary">纪录片感</option>
+            </select>
+          </label>
+
+          <label>
+            时长
+            <select id="duration" name="duration">
+              <option value="5">5 秒</option>
+              <option value="10" selected>10 秒</option>
+              <option value="15">15 秒</option>
+              <option value="30">30 秒</option>
+            </select>
+          </label>
+
+          <label>
+            画幅
+            <select id="aspect" name="aspect">
+              <option value="9:16" selected>9:16 竖屏</option>
+              <option value="16:9">16:9 横屏</option>
+              <option value="1:1">1:1 方形</option>
+            </select>
+          </label>
+
+          <label>
+            镜头运动
+            <select id="camera" name="camera">
+              <option value="handheld">手持轻微晃动</option>
+              <option value="push">缓慢推进</option>
+              <option value="orbit">环绕主体</option>
+              <option value="tracking">跟随移动</option>
+              <option value="static">固定机位</option>
+            </select>
+          </label>
+
+          <label>
+            情绪氛围
+            <select id="mood" name="mood">
+              <option value="healing">治愈放松</option>
+              <option value="exciting">兴奋有冲击力</option>
+              <option value="premium">高级精致</option>
+              <option value="warm">温暖真实</option>
+              <option value="funny">轻松有趣</option>
+            </select>
+          </label>
+
+          <label class="wide">
+            结尾行动号召
+            <input id="cta" name="cta" type="text" value="关注我，下一条继续带你看中国山河" maxlength="80">
+          </label>
+
+          <div class="form-actions wide">
+            <button class="button primary" type="submit">生成完整方案</button>
+            <button class="button secondary" type="button" id="exampleButton">换个赚钱案例</button>
+          </div>
+          <p class="form-note wide">免费版在浏览器本地生成，不上传你的输入。需要更强的带货脚本、批量选题或代做成片，可看下方付费服务。</p>
+        </form>
+
+        <section class="panel output-panel" aria-live="polite">
+          <div class="output-header">
+            <div>
+              <p class="eyebrow">生成结果</p>
+              <h3 id="resultTitle">你的视频方案</h3>
+            </div>
+            <div class="output-actions">
+              <button class="small-button" type="button" id="copyAllButton">复制全部</button>
+              <button class="small-button" type="button" id="downloadButton">下载 TXT</button>
+            </div>
+          </div>
+
+          <article class="result-block">
+            <div class="result-title-row">
+              <h4>爆款标题</h4>
+              <button class="copy-button" type="button" data-copy-target="titlesOutput">复制</button>
+            </div>
+            <pre id="titlesOutput"></pre>
+          </article>
+
+          <article class="result-block">
+            <div class="result-title-row">
+              <h4>分镜脚本</h4>
+              <button class="copy-button" type="button" data-copy-target="storyboardOutput">复制</button>
+            </div>
+            <pre id="storyboardOutput"></pre>
+          </article>
+
+          <article class="result-block highlight">
+            <div class="result-title-row">
+              <h4>英文视频提示词</h4>
+              <button class="copy-button" type="button" data-copy-target="promptOutput">复制</button>
+            </div>
+            <pre id="promptOutput"></pre>
+          </article>
+
+          <article class="result-block">
+            <div class="result-title-row">
+              <h4>负面提示词</h4>
+              <button class="copy-button" type="button" data-copy-target="negativeOutput">复制</button>
+            </div>
+            <pre id="negativeOutput"></pre>
+          </article>
+
+          <article class="result-block">
+            <div class="result-title-row">
+              <h4>发布文案</h4>
+              <button class="copy-button" type="button" data-copy-target="captionOutput">复制</button>
+            </div>
+            <pre id="captionOutput"></pre>
+          </article>
+
+          <p class="status" id="statusMessage" role="status"></p>
+        </section>
+      </div>
+    </section>
+
+    <section class="section steps">
+      <div class="section-heading">
+        <p class="eyebrow">How it works</p>
+        <h2>三步开始发视频</h2>
+      </div>
+      <div class="card-grid three">
+        <article class="card">
+          <span class="step-number">1</span>
+          <h3>写一句话</h3>
+          <p>写清主体、场景、动作和你想让观众感受到的情绪。</p>
+        </article>
+        <article class="card">
+          <span class="step-number">2</span>
+          <h3>复制提示词</h3>
+          <p>把英文提示词粘贴到即梦、可灵、Runway 等 AI 视频工具。</p>
+        </article>
+        <article class="card">
+          <span class="step-number">3</span>
+          <h3>发布并复盘</h3>
+          <p>用生成的标题和文案发布，观察完播、收藏和私信，再迭代下一条。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="section-heading">
+        <p class="eyebrow">Paid services</p>
+        <h2>免费工具引流，付费服务赚钱</h2>
+        <p>先用免费工具验证需求。真正收费的是节省时间、提高转化和直接交付成片。</p>
+      </div>
+      <div class="card-grid four pricing-grid">
+        <article class="card price-card">
+          <p class="plan">体验</p>
+          <h3>免费生成器</h3>
+          <p class="price">¥0</p>
+          <ul>
+            <li>无限生成基础方案</li>
+            <li>标题、分镜和提示词</li>
+            <li>适合先试效果</li>
+          </ul>
+          <a class="button secondary full" href="#generator">免费使用</a>
+        </article>
+        <article class="card price-card featured">
+          <p class="plan">最容易成交</p>
+          <h3>50 条提示词包</h3>
+          <p class="price">¥29.9</p>
+          <ul>
+            <li>产品、探店、旅行、口播分类</li>
+            <li>每条含标题和发布文案</li>
+            <li>适合批量做内容</li>
+          </ul>
+          <button class="button primary full consult-button" type="button" data-service="50 条 AI 短视频提示词包（¥29.9）">复制咨询话术</button>
+        </article>
+        <article class="card price-card">
+          <p class="plan">定制</p>
+          <h3>单条脚本定制</h3>
+          <p class="price">¥99</p>
+          <ul>
+            <li>按产品和目标观众定制</li>
+            <li>钩子、分镜、提示词、文案</li>
+            <li>含一次修改</li>
+          </ul>
+          <button class="button secondary full consult-button" type="button" data-service="单条 AI 短视频脚本定制（¥99）">复制咨询话术</button>
+        </article>
+        <article class="card price-card">
+          <p class="plan">省时间</p>
+          <h3>代做短视频</h3>
+          <p class="price">¥199<span>起</span></p>
+          <ul>
+            <li>脚本、生成、字幕和封面</li>
+            <li>交付可直接发布的竖屏视频</li>
+            <li>5 条套餐可谈优惠</li>
+          </ul>
+          <button class="button secondary full consult-button" type="button" data-service="AI 短视频代做服务（¥199 起）">复制咨询话术</button>
+        </article>
+      </div>
+      <p class="pricing-note">下单前先确认需求、交付时间和修改次数。不要承诺播放量或销售额，避免虚假宣传。</p>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-heading">
+        <p class="eyebrow">FAQ</p>
+        <h2>常见问题</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>这个工具能保证视频爆吗？</summary>
+          <p>不能。工具能提高出片效率和表达质量，但播放量还取决于选题、账号、发布时间和观众反馈。</p>
+        </details>
+        <details>
+          <summary>英文提示词可以粘贴到哪里？</summary>
+          <p>可以尝试即梦、可灵、Runway、Pika 等支持文本生成视频的工具。不同模型对镜头和时长的理解不同，必要时按分镜拆成多段生成。</p>
+        </details>
+        <details>
+          <summary>为什么免费工具还能赚钱？</summary>
+          <p>免费工具负责吸引有需求的人；提示词包、定制脚本和代做成片负责收费。先验证有人咨询，再扩充产品。</p>
+        </details>
+        <details>
+          <summary>商家适合用什么类型？</summary>
+          <p>餐饮和本地店选“探店美食”，电商产品选“产品带货”，课程和咨询选“口播知识”，品牌宣传选“品牌广告”。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>一句话成片</strong>
+    <span>免费 AI 短视频提示词生成器 · 先做出第一条，再谈爆款</span>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
